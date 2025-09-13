@@ -6,20 +6,12 @@ const SpecialWishes = ({ isIOS }) => {
   const [showHeart, setShowHeart] = useState(false)
 
   const wishes = `
-haiii sayanggg! 🙋🏻‍♀️💕 aku gatau harus mulai cerpen panjang ini darimana sayang hihi ^_^
-
-aku mau ucapin.. selamat ulangtahun 🥳🎂 dan selamat bertumbuh jauh lebih baik 🌱 sayanganku kecintaanku 💖, panjang umur, a wish for u on ur birthday 🎁✨, whatever u ask may u receive 🙏🏻, whatever u seek may u find 🌟, whatever u wish may it be fulfilled on ur birthday 🎉 and together, i hope u will walk on this journey knowing that u belong babe 🤍
-
-i hope even if things sometime do not go ur way 🚧, u will stop trying, u will not give up on urself 💪🏻 and on ur thoughest days, i hope u will reminding your self of this word:
-"u deserve better ✨, kamu layak dicintai 💕 dan dirayakan dalam hal apapun!!"
-
-aku sangat berharap dan berdoa untuk kamu 🙏🏻, mudah mudahan kamu terus diberi kesehatan 🩵, semoga semesta selalu memberimu kemudahan atas segala usahamu 🌌, semoga doamu selalu terkabul satu persatu 🌠, semoga langkah kakimu selalu diringankan 🚶🏻‍♂️, semoga pundakmu dikuatkan 🛡️, semoga segala urusanmu dipermudah 🌿, semoga hatimu dilapangkan 🕊️ atas segala takdir yang di luar rencanamu, dan semoga kamu selalu dikelilingi orang-orang baik di mana pun kamu berada 🌍 sayangkuu.
-
-semangat berproses lelaki baikku 🫶🏻🔥!! step by step yaa, nikmati anak tangganya satu persatu 🪜, kamu ga lagi balapan sama siapapun dalam hidup ini 🏁🚫. so, enjoy ur process 🌷. apapun yang lagi kamu usahakan, semoga selalu dilancarkan 💗✨
-
-nanti setelah kamu selesai berproses dan mencapai semua targetmu 🏆, semoga aku masih menjadi perempuan yang kamu inginkan yaa 🫂🤍
-
-aku akan jadi orang yang paling keras teriak "congrats 🥳🎊 and proud of you 💐" ketika kamu berhasil meraih mimpi ituu 👮🏻‍♂️🚓.
+Sayangku 💖, hari ini adalah momen yang paling indah karena hari ini kamu lahir ke dunia 🎉. Aku ingin berdoa agar kamu selalu dalam lindungan Tuhan 🙏, diberi kesehatan 💪, kekuatan 🛡, dan kebahagiaan yang tiada akhir 🌈✨.
+Aku tahu hidup tidak selalu mudah 🌧, tapi aku ingin kamu tahu bahwa kamu tidak sendiri 🤝. Aku akan selalu mendukungmu 💞, menyemangati kamu 💫, dan menjadi pundakmu saat kamu lelah 😔➡💆‍♀.
+Semoga setiap langkahmu penuh keberkahan 🕌, dan setiap impianmu satu per satu menjadi kenyataan 🌠. Kamu punya hati yang tulus 💓, senyum yang menenangkan 😊, dan jiwa yang cantik luar dalam 🌹. Dunia butuh lebih banyak orang sepertimu 🌍❤.
+Aku ingin kamu tahu bahwa aku percaya padamu sepenuhnya 🙌. Kamu kuat 💥, kamu hebat 🦋, dan kamu pantas mendapatkan yang terbaik 🏆. Jangan pernah ragukan dirimu sendiri 🙅‍♀, karena kamu adalah cahaya dalam hidup banyak orang 🌟, termasuk hidupku 💘.
+Jika suatu hari kamu merasa ragu atau takut 😟, ingatlah doaku ini: Semoga kamu selalu dikelilingi orang-orang baik 👨‍👩‍👧‍👦, rezeki yang cukup 💰, dan cinta yang tulus dari semua arah 💗. Termasuk dariku 🫶.
+Aku cinta kamu ❤, dan akan selalu mencintaimu 💍.
   `
 
   return (
